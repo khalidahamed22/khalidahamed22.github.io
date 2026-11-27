@@ -1,8 +1,8 @@
 
 export const profile = {
   name: "Khalid Ahamed",
-  role: "Cybersecurity Analyst",
-  headline: "Cybersecurity, Risk Management & Security Operations",
+  role: "Cybersecurity Generalists",
+  headline: "Cybersecurity Analyst | GRC | Information Security | Risk | Compliance",
   intro:
     "Focused on cybersecurity operations, threat analysis, vulnerability assessment, application security, and information security governance. Interested in building practical security capabilities through risk-based approaches and structured security frameworks.",
   github: "https://github.com/khalidahamed22",
