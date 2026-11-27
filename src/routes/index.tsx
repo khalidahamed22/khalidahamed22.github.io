@@ -14,7 +14,7 @@ import {
   Phone,
 } from "lucide-react";
 
-import portrait from "../assets/khalid-portrait.jpg";
+import portrait from "../assets/khalid-portrait.jpeg";
 
 import {
   profile,
