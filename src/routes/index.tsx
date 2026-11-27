@@ -32,7 +32,7 @@ function HomePage() {
             href="#home"
             className="text-xl font-bold tracking-tight text-white"
           >
-            Khalid Ahamed<span className="text-cyan-400">.</span>
+            KHALID AHAMED<span className="text-cyan-400">.</span>
           </a>
           <div className="hidden items-center gap-8 text-sm text-slate-300 md:flex">
             <a href="#about" className="transition hover:text-cyan-400">
