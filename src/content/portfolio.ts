@@ -95,8 +95,34 @@ export const projects = [
       ["Assessment Coverage", "Six CSF Functions and 12 representative Subcategories"]
     ],
     link: "https://github.com/khalidahamed22/nist-csf-2.0-assessment"
+  },
+  {
+    tag: "Application Security Project 03",
+    title: "Website Vulnerability Assessment",
+    summary:
+      "Developed a simulated web application vulnerability assessment for NovaCart Technologies (Pvt) Ltd, a fictional e-commerce organisation. The project demonstrates vulnerability identification, security risk analysis, remediation planning, and retesting.",
+    scope: [
+      "Assessment planning and scope definition",
+      "OWASP-based assessment methodology",
+      "Target information and application profiling",
+      "Simulated web application vulnerability findings",
+      "Vulnerability severity and risk prioritisation",
+      "Detailed vulnerability findings register",
+      "Security remediation recommendations",
+      "Remediation tracking and ownership",
+      "Simulated vulnerability retesting",
+      "Final assessment report"
+    ],
+    meta: [
+      ["Framework", "OWASP Top 10:2025"],
+      ["Assessment Reference", "OWASP Web Security Testing Guide"],
+      ["Scoring Reference", "CVSS v4.0"],
+      ["Organisation", "NovaCart Technologies (Pvt) Ltd"],
+      ["Project Type", "Simulated Web Application Assessment"]
+    ],
+    link: "https://github.com/khalidahamed22/website-vulnerability-assessment"
   }
 ] as const;
 
 export const disclaimer =
-  "Both projects use a fictional organisation and are simulated portfolio exercises. They do not represent independently verified organisational implementations, audits or certifications.";
+  "All three projects use fictional organisations and are simulated portfolio exercises. They do not represent independently verified organisational implementations, audits, penetration tests, or certifications.";
